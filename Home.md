@@ -1,3 +1,3 @@
 Hier können wir Informationen zu unterschiedlichsten Diensten sammeln...
 
-# Wichtig: Diese Inhalte sind nicht als "nicht rechtsicher" einzustufen. Die Ersteller sind keine Rechtsanwälte. Die Ersteller können, wollen und dürfen keinerlei Rechtsberatung leisten. Dies ist nur eine Sammlung möglicher Informationen!
+# Wichtig: Diese Inhalte sind als "nicht rechtsicher" einzustufen. Die Ersteller sind keine Rechtsanwälte. Die Ersteller können, wollen und dürfen keinerlei Rechtsberatung leisten. Dies ist nur eine Sammlung möglicher Informationen!
