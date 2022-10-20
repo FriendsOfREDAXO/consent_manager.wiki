@@ -33,6 +33,13 @@ Die Ausspielung von YouTube ist standardmäßig deaktiviert. Wenn Sie YouTube ak
  desc: "Registriert eine eindeutige ID auf mobilen Geräten, um Tracking basierend auf dem geografischen GPS-Standort zu ermöglichen."
 ```
 
+** Anbieter: **
+
+Google LLC
+
+** Link zur Datenschutzerklärung: **
+
+https://policies.google.com/privacy
 
 ---
 
